@@ -1,0 +1,8 @@
+28-Nov-2026 21:36:52 | INFO    | KLayout version detected: 0.30.13 (required >= 0.30.5)
+28-Nov-2026 21:36:52 | INFO    | Using DRC JSON file: /home/rebeca/projetos/PDK/IHP-Open-PDK/ihp-sg13g2/libs.tech/klayout/python/sg13g2_pycell_lib/sg13g2_tech_mod.json
+28-Nov-2026 21:37:24 | ERROR   | ==================================================================================
+28-Nov-2026 21:37:24 | ERROR   | ❌ --- KLayout DRC Check Failed: Violations were detected in the layout. --- ❌
+28-Nov-2026 21:37:24 | ERROR   | ==================================================================================
+28-Nov-2026 21:37:24 | ERROR   | Violated rules are : {'M4.j', 'M3.j', 'LU.b', 'M1.j', 'M5.j', 'AFil.g', 'NW.b', 'TM1.c', 'M2.b', 'GFil.g', 'TM2.c', 'Gat.e', 'M2.j', 'V1.b', 'M1.d', 'LU.a', 'V1.a', 'M1.b', 'M2.c1'}
+
+28-Nov-2026 21:37:24 | INFO    | Total DRC Run time: 32.69 seconds (including execution, analysis, and reporting)

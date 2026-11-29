@@ -1,0 +1,16 @@
+29-Nov-2026 00:33:54 | INFO    | Your Klayout version is: KLayout 0.30.13 (required >= 0.30.5)
+29-Nov-2026 00:33:54 | INFO    | Running SG13G2 LVS checks on design /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical/SRAM8T_ROUTE_CANDIDATE.gds on cell SRAM8T_TOPOLOGICAL_PLACEMENT
+29-Nov-2026 00:33:57 | INFO    | ==============================================================================
+29-Nov-2026 00:33:57 | INFO    | Important Summary
+29-Nov-2026 00:33:57 | INFO    | +------------------+--------------------------------------------------------------------------------------+
+29-Nov-2026 00:33:57 | INFO    | | Status           | NET_ONLY                                                                             |
+29-Nov-2026 00:33:57 | INFO    | | Mode             | NET_ONLY                                                                             |
+29-Nov-2026 00:33:57 | INFO    | | Outcome          | NET_ONLY mode: extracted netlist generated from layout only.                         |
+29-Nov-2026 00:33:57 | INFO    | | Layout           | SRAM8T_ROUTE_CANDIDATE.gds                                                           |
+29-Nov-2026 00:33:57 | INFO    | | Top Cell         | SRAM8T_TOPOLOGICAL_PLACEMENT                                                         |
+29-Nov-2026 00:33:57 | INFO    | | Results Dir      | /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical/LVS_SRAM8T_EXTRACTION |
+29-Nov-2026 00:33:57 | INFO    | | Warnings         | 0                                                                                    |
+29-Nov-2026 00:33:57 | INFO    | | Errors           | 0                                                                                    |
+29-Nov-2026 00:33:57 | INFO    | | Run Time (s)     | 2.926                                                                                |
+29-Nov-2026 00:33:57 | INFO    | +------------------+--------------------------------------------------------------------------------------+
+29-Nov-2026 00:33:57 | INFO    | ==============================================================================

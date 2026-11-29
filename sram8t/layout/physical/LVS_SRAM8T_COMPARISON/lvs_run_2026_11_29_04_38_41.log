@@ -1,0 +1,23 @@
+29-Nov-2026 00:38:41 | INFO    | Your Klayout version is: KLayout 0.30.13 (required >= 0.30.5)
+29-Nov-2026 00:38:41 | INFO    | Running SG13G2 LVS checks on design /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical/SRAM8T_ROUTE_CANDIDATE.gds on cell SRAM8T_TOPOLOGICAL_PLACEMENT
+29-Nov-2026 00:38:44 | ERROR   | KLayout run failed with exit code 1.
+29-Nov-2026 00:38:44 | ERROR   | KLayout stderr: ERROR: In /home/rebeca/projetos/PDK/IHP-Open-PDK/ihp-sg13g2/libs.tech/klayout/tech/lvs/sg13g2.lvs: Can't find a schematic counterpart for the top cell SRAM8T_TOPOLOGICAL_PLACEMENT - use 'same_circuit' to establish a correspondence
+29-Nov-2026 00:38:44 | ERROR   | KLayout stderr: ERROR: RuntimeError: Can't find a schematic counterpart for the top cell SRAM8T_TOPOLOGICAL_PLACEMENT - use 'same_circuit' to establish a correspondence in Executable::execute
+29-Nov-2026 00:38:44 | INFO    | ==============================================================================
+29-Nov-2026 00:38:44 | INFO    | Important Summary
+29-Nov-2026 00:38:44 | INFO    | +------------------+--------------------------------------------------------------------------------------+
+29-Nov-2026 00:38:44 | INFO    | | Status           | PASS                                                                                 |
+29-Nov-2026 00:38:44 | INFO    | | Mode             | COMPARE                                                                              |
+29-Nov-2026 00:38:44 | INFO    | | Outcome          | Comparison mode: completed (no explicit PASS/FAIL signature found).                  |
+29-Nov-2026 00:38:44 | INFO    | | Layout           | SRAM8T_ROUTE_CANDIDATE.gds                                                           |
+29-Nov-2026 00:38:44 | INFO    | | Top Cell         | n/a                                                                                  |
+29-Nov-2026 00:38:44 | INFO    | | Results Dir      | /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical/LVS_SRAM8T_COMPARISON |
+29-Nov-2026 00:38:44 | INFO    | | Warnings         | 0                                                                                    |
+29-Nov-2026 00:38:44 | INFO    | | Errors           | 3                                                                                    |
+29-Nov-2026 00:38:44 | INFO    | | Run Time (s)     | 2.758                                                                                |
+29-Nov-2026 00:38:44 | INFO    | +------------------+--------------------------------------------------------------------------------------+
+29-Nov-2026 00:38:44 | ERROR   | Key errors:
+29-Nov-2026 00:38:44 | ERROR   |   - KLayout run failed with exit code 1.
+29-Nov-2026 00:38:44 | ERROR   |   - KLayout stderr: ERROR: In /home/rebeca/projetos/PDK/IHP-Open-PDK/ihp-sg13g2/libs.tech/klayout/tech/lvs/sg13g2.lvs: Can't find a schematic counterpart for the top cell SRAM8T_TOPOLOGICAL_PLACEMENT - use 'same_circuit' to establish a correspondence
+29-Nov-2026 00:38:44 | ERROR   |   - KLayout stderr: ERROR: RuntimeError: Can't find a schematic counterpart for the top cell SRAM8T_TOPOLOGICAL_PLACEMENT - use 'same_circuit' to establish a correspondence in Executable::execute
+29-Nov-2026 00:38:44 | INFO    | ==============================================================================

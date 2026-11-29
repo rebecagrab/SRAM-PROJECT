@@ -1,0 +1,9 @@
+Device,Type,Drain,Gate,Source,Bulk,Function
+M1,NMOS,Q,QB,GND,GND,Core pull-down
+M2,NMOS,QB,Q,GND,GND,Core pull-down
+M3,PMOS,Q,QB,VDD,VDD,Core pull-up
+M4,PMOS,QB,Q,VDD,VDD,Core pull-up
+M5,NMOS,Q,WWL,BL,GND,Write access
+M6,NMOS,QB,WWL,BLB,GND,Write access
+M7,NMOS,RBL,RWL,net1,GND,Read port
+M8,NMOS,net1,Q,GND,GND,Read port

@@ -1,0 +1,49 @@
+# Logfile created on 2026-11-29 00:41:45 -0400 by logger.rb/v1.4.3
+2026-11-29 00:41:45 -0400: Memory Usage (433240K) : Starting running SG13G2 Klayout LVS runset on /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical/LVS_SRAM8T_FINAL/__layout_netlist_dummy__.gds
+2026-11-29 00:41:45 -0400: Memory Usage (433240K) : Ruby Version for klayout: 3.0.2
+2026-11-29 00:41:45 -0400: Memory Usage (433676K) : Loading database to memory is complete.
+2026-11-29 00:41:45 -0400: Memory Usage (433676K) : SG13G2 Klayout LVS runset output at: /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical/LVS_SRAM8T_FINAL/__layout_netlist_dummy__.lvsdb
+2026-11-29 00:41:45 -0400: Memory Usage (433676K) : Evaluate switches.
+2026-11-29 00:41:45 -0400: Memory Usage (433676K) : Extracted netlist with net names: true
+2026-11-29 00:41:45 -0400: Memory Usage (433676K) : Extracted netlist with comments in details: false
+2026-11-29 00:41:45 -0400: Memory Usage (433676K) : Selected NET_ONLY option: false
+2026-11-29 00:41:45 -0400: Memory Usage (433676K) : Selected LAYOUT_NETLIST option: /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical/LVS_SRAM8T_EXTRACTION/SRAM8T_ROUTE_CANDIDATE_extracted.cir
+2026-11-29 00:41:45 -0400: Memory Usage (433676K) : Selected IGNORE_TOP_PORTS_MISMATCH option: 
+2026-11-29 00:41:45 -0400: Memory Usage (433676K) : Selected IMPLICIT_NETS option: (none)
+2026-11-29 00:41:45 -0400: Memory Usage (433676K) : Selected TOP_LVL_PINS option: false
+2026-11-29 00:41:45 -0400: Memory Usage (433676K) : Selected COMBINE DEVICES option: false
+2026-11-29 00:41:45 -0400: Memory Usage (433676K) : Selected PURGE option: false
+2026-11-29 00:41:45 -0400: Memory Usage (433676K) : Selected PURGE_NETS option: false
+2026-11-29 00:41:45 -0400: Memory Usage (433676K) : Selected SIMPLIFY option: true
+2026-11-29 00:41:45 -0400: Memory Usage (433676K) : Selected SERIES_RES option: true
+2026-11-29 00:41:45 -0400: Memory Usage (433676K) : Selected PARALLEL_RES option: true
+2026-11-29 00:41:45 -0400: Memory Usage (433676K) : Selected DISABLE_TAP_EXTRACTION option: false
+2026-11-29 00:41:45 -0400: Memory Usage (433676K) : flat  mode is enabled.
+2026-11-29 00:41:45 -0400: Memory Usage (433932K) : Netlist file: /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/schematic/simulations/sram8t.spice
+2026-11-29 00:41:45 -0400: Memory Usage (433932K) : LVS extracted netlist at: /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical/LVS_SRAM8T_FINAL/__layout_netlist_dummy___extracted.cir
+2026-11-29 00:41:45 -0400: Memory Usage (433932K) : Applying SRAM integration support.
+2026-11-29 00:41:45 -0400: Memory Usage (433932K) : Starting SG13G2 LVS runset
+2026-11-29 00:41:45 -0400: Memory Usage (433932K) : LAYOUT_NETLIST enabled: skipping derivations/connectivity/extraction and loading layout netlist from file.
+2026-11-29 00:41:45 -0400: Memory Usage (435084K) : Layout-side netlist file: /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical/LVS_SRAM8T_EXTRACTION/SRAM8T_ROUTE_CANDIDATE_extracted.cir
+2026-11-29 00:41:45 -0400: Memory Usage (435084K) : Starting SG13G2 LVS Options Preparations
+2026-11-29 00:41:45 -0400: Memory Usage (435084K) : SG13G2 LVS flow: layout_netlist input -> alignment -> option preparation -> comparison.
+2026-11-29 00:41:45 -0400: Memory Usage (435084K) : Starting SG13G2 LVS Alignment
+2026-11-29 00:41:45 -0400: Memory Usage (435252K) : Starting SG13G2 LVS Simplification
+2026-11-29 00:41:45 -0400: Memory Usage (435252K) : [layout_netlist] simplify: ENABLED
+2026-11-29 00:41:45 -0400: Memory Usage (435252K) : [layout_netlist] make_top_level_pins: SKIPPED
+2026-11-29 00:41:45 -0400: Memory Usage (435252K) : [layout_netlist] combine_devices: SKIPPED
+2026-11-29 00:41:45 -0400: Memory Usage (435252K) : [layout_netlist] purge: SKIPPED
+2026-11-29 00:41:45 -0400: Memory Usage (435252K) : [layout_netlist] purge_nets: SKIPPED
+2026-11-29 00:41:45 -0400: Memory Usage (435252K) : [layout_netlist] purge_devices: SKIPPED
+2026-11-29 00:41:45 -0400: Memory Usage (435252K) : [schematic_netlist] simplify: ENABLED
+2026-11-29 00:41:45 -0400: Memory Usage (435252K) : [schematic_netlist] make_top_level_pins: SKIPPED
+2026-11-29 00:41:45 -0400: Memory Usage (435252K) : [schematic_netlist] combine_devices: SKIPPED
+2026-11-29 00:41:45 -0400: Memory Usage (435252K) : [schematic_netlist] purge: SKIPPED
+2026-11-29 00:41:45 -0400: Memory Usage (435252K) : [schematic_netlist] purge_nets: SKIPPED
+2026-11-29 00:41:45 -0400: Memory Usage (435252K) : [schematic_netlist] purge_devices: SKIPPED
+2026-11-29 00:41:45 -0400: Memory Usage (435252K) : Starting SG13G2 LVS Comparison in strict port mode.
+2026-11-29 00:41:45 -0400: Memory Usage (435252K) : flag_missing_ports enabled: missing/mislabeled top-level ports are treated as errors.
+2026-11-29 00:41:45 -0400: Memory Usage (435252K) : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-11-29 00:41:45 -0400: Memory Usage (435252K) : ERROR : Netlists don't match
+2026-11-29 00:41:45 -0400: Memory Usage (435252K) : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-11-29 00:41:45 -0400: Memory Usage (435252K) : LVS Total Run time 0.007347 seconds

@@ -1,0 +1,9 @@
+# Logfile created on 2026-11-28 21:54:38 -0400 by logger.rb/v1.4.3
+2026-11-28 21:54:38 -0400: Memory Usage (432676K) : Starting running IHP-SG13G2 Klayout DRC maximum runset on /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical/SRAM8T_ROUTE_CANDIDATE.gds
+2026-11-28 21:54:38 -0400: Memory Usage (432676K) : Ruby Version for klayout: 3.0.2
+2026-11-28 21:54:38 -0400: Memory Usage (433748K) : Loading database to memory is complete.
+2026-11-28 21:54:38 -0400: Memory Usage (433748K) : IHP-SG13G2 Klayout DRC maximum runset output at: /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical/DRC_RUN_2/SRAM8T_ROUTE_CANDIDATE_SRAM8T_TOPOLOGICAL_PLACEMENT_sg13g2_maximal.lyrdb
+2026-11-28 21:54:38 -0400: Memory Usage (433876K) : Evaluate switches.
+2026-11-28 21:54:38 -0400: Memory Usage (433876K) : Klayout will use 8 thread(s)
+2026-11-28 21:54:38 -0400: Memory Usage (433876K) : deep mode is enabled for sg13g2_maximal runset.
+2026-11-28 21:54:41 -0400: Memory Usage (464400K) : KLayout DRC run for maximum ruleSet completed in 3.12 seconds

@@ -1,0 +1,11 @@
+#%lvsdb-klayout
+J(
+ W(sram8t)
+ U(0.001)
+ K(sg13_lv_nmos MOS4)
+ K(sg13_lv_pmos MOS4)
+)
+H(
+)
+Z(
+)
