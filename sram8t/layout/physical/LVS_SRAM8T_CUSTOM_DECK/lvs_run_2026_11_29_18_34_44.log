@@ -1,0 +1,17 @@
+29-Nov-2026 14:34:44 | ERROR   | Could not read klayout version from /home/rebeca/projetos/versions.txt: [Errno 2] No such file or directory: '/home/rebeca/projetos/versions.txt'
+29-Nov-2026 14:34:44 | INFO    | ==============================================================================
+29-Nov-2026 14:34:44 | INFO    | Important Summary
+29-Nov-2026 14:34:44 | INFO    | +------------------+---------------------------------------------------------------------------------------+
+29-Nov-2026 14:34:44 | INFO    | | Status           | UNKNOWN                                                                               |
+29-Nov-2026 14:34:44 | INFO    | | Mode             | COMPARE                                                                               |
+29-Nov-2026 14:34:44 | INFO    | | Outcome          | Comparison mode: outcome unknown (layout log not found).                              |
+29-Nov-2026 14:34:44 | INFO    | | Layout           | SRAM8T_ROUTE_CANDIDATE.gds                                                            |
+29-Nov-2026 14:34:44 | INFO    | | Top Cell         | SRAM8T_TOPOLOGICAL_PLACEMENT                                                          |
+29-Nov-2026 14:34:44 | INFO    | | Results Dir      | /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical/LVS_SRAM8T_CUSTOM_DECK |
+29-Nov-2026 14:34:44 | INFO    | | Warnings         | 0                                                                                     |
+29-Nov-2026 14:34:44 | INFO    | | Errors           | 1                                                                                     |
+29-Nov-2026 14:34:44 | INFO    | | Run Time (s)     | 0.0                                                                                   |
+29-Nov-2026 14:34:44 | INFO    | +------------------+---------------------------------------------------------------------------------------+
+29-Nov-2026 14:34:44 | ERROR   | Key errors:
+29-Nov-2026 14:34:44 | ERROR   |   - Could not read klayout version from /home/rebeca/projetos/versions.txt: [Errno 2] No such file or directory: '/home/rebeca/projetos/versions.txt'
+29-Nov-2026 14:34:44 | INFO    | ==============================================================================

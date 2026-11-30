@@ -1,0 +1,23 @@
+29-Nov-2026 15:10:30 | INFO    | Your Klayout version is: KLayout 0.30.13 (required >= 0.30.5)
+29-Nov-2026 15:10:30 | INFO    | Running SG13G2 LVS checks on design /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical/SRAM8T_ROUTE_CANDIDATE.gds on cell SRAM8T_TOPOLOGICAL_PLACEMENT
+29-Nov-2026 15:10:31 | ERROR   | KLayout run failed with exit code 1.
+29-Nov-2026 15:10:31 | ERROR   | KLayout stderr: ERROR: In /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical/sg13g2_sram8t_test.lvs: Unable to open file: /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical//rule_decks/custom_classes.lvs (errno=2) in MacroInterpreter::include_expansion
+29-Nov-2026 15:10:31 | ERROR   | KLayout stderr: ERROR: RuntimeError: Unable to open file: /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical//rule_decks/custom_classes.lvs (errno=2) in MacroInterpreter::include_expansion in Executable::execute
+29-Nov-2026 15:10:31 | INFO    | ==============================================================================
+29-Nov-2026 15:10:31 | INFO    | Important Summary
+29-Nov-2026 15:10:31 | INFO    | +------------------+---------------------------------------------------------------------------------------+
+29-Nov-2026 15:10:31 | INFO    | | Status           | UNKNOWN                                                                               |
+29-Nov-2026 15:10:31 | INFO    | | Mode             | COMPARE                                                                               |
+29-Nov-2026 15:10:31 | INFO    | | Outcome          | Comparison mode: outcome unknown (layout log not found).                              |
+29-Nov-2026 15:10:31 | INFO    | | Layout           | SRAM8T_ROUTE_CANDIDATE.gds                                                            |
+29-Nov-2026 15:10:31 | INFO    | | Top Cell         | SRAM8T_TOPOLOGICAL_PLACEMENT                                                          |
+29-Nov-2026 15:10:31 | INFO    | | Results Dir      | /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical/LVS_SRAM8T_CUSTOM_DECK |
+29-Nov-2026 15:10:31 | INFO    | | Warnings         | 0                                                                                     |
+29-Nov-2026 15:10:31 | INFO    | | Errors           | 3                                                                                     |
+29-Nov-2026 15:10:31 | INFO    | | Run Time (s)     | 1.597                                                                                 |
+29-Nov-2026 15:10:31 | INFO    | +------------------+---------------------------------------------------------------------------------------+
+29-Nov-2026 15:10:31 | ERROR   | Key errors:
+29-Nov-2026 15:10:31 | ERROR   |   - KLayout run failed with exit code 1.
+29-Nov-2026 15:10:31 | ERROR   |   - KLayout stderr: ERROR: In /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical/sg13g2_sram8t_test.lvs: Unable to open file: /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical//rule_decks/custom_classes.lvs (errno=2) in MacroInterpreter::include_expansion
+29-Nov-2026 15:10:31 | ERROR   |   - KLayout stderr: ERROR: RuntimeError: Unable to open file: /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical//rule_decks/custom_classes.lvs (errno=2) in MacroInterpreter::include_expansion in Executable::execute
+29-Nov-2026 15:10:31 | INFO    | ==============================================================================

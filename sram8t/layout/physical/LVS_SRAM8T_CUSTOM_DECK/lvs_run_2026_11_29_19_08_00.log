@@ -1,0 +1,17 @@
+29-Nov-2026 15:08:00 | ERROR   | Could not read klayout version from /home/rebeca/projetos/sram/SRAM-PROJECT/versions.txt: [Errno 2] No such file or directory: '/home/rebeca/projetos/sram/SRAM-PROJECT/versions.txt'
+29-Nov-2026 15:08:00 | INFO    | ==============================================================================
+29-Nov-2026 15:08:00 | INFO    | Important Summary
+29-Nov-2026 15:08:00 | INFO    | +------------------+---------------------------------------------------------------------------------------+
+29-Nov-2026 15:08:00 | INFO    | | Status           | PASS                                                                                  |
+29-Nov-2026 15:08:00 | INFO    | | Mode             | COMPARE                                                                               |
+29-Nov-2026 15:08:00 | INFO    | | Outcome          | Comparison mode: completed (no explicit PASS/FAIL signature found).                   |
+29-Nov-2026 15:08:00 | INFO    | | Layout           | SRAM8T_ROUTE_CANDIDATE.gds                                                            |
+29-Nov-2026 15:08:00 | INFO    | | Top Cell         | SRAM8T_TOPOLOGICAL_PLACEMENT                                                          |
+29-Nov-2026 15:08:00 | INFO    | | Results Dir      | /home/rebeca/projetos/sram/SRAM-PROJECT/sram8t/layout/physical/LVS_SRAM8T_CUSTOM_DECK |
+29-Nov-2026 15:08:00 | INFO    | | Warnings         | 0                                                                                     |
+29-Nov-2026 15:08:00 | INFO    | | Errors           | 1                                                                                     |
+29-Nov-2026 15:08:00 | INFO    | | Run Time (s)     | 0.007                                                                                 |
+29-Nov-2026 15:08:00 | INFO    | +------------------+---------------------------------------------------------------------------------------+
+29-Nov-2026 15:08:00 | ERROR   | Key errors:
+29-Nov-2026 15:08:00 | ERROR   |   - Could not read klayout version from /home/rebeca/projetos/sram/SRAM-PROJECT/versions.txt: [Errno 2] No such file or directory: '/home/rebeca/projetos/sram/SRAM-PROJECT/versions.txt'
+29-Nov-2026 15:08:00 | INFO    | ==============================================================================
