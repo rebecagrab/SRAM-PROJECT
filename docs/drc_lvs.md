@@ -312,3 +312,19 @@ Durante esta etapa, foram estabelecidas as seguintes práticas para o desenvolvi
 5. Reduzir as violações DRC remanescentes.
 6. Reexecutar DRC e LVS após as correções.
 7. Buscar uma validação física consistente da SRAM8T antes de considerar o layout final.
+
+### Atualização de progresso — SRAM8T Physical Design
+
+**Status:** Layout físico em andamento — checkpoint salvo.
+
+- Layout físico da célula SRAM8T desenvolvido.
+- Roteamento físico realizado.
+- DRC concluído na etapa atual do projeto.
+- Etapa de LVS trabalhada; correspondência de circuitos (*alignment*) permanece como pendência de validação formal.
+- Arquivos de layout e resultados de trabalho preservados.
+- **Próxima etapa prevista no cronograma: PEX (Parasitic Extraction)** — extração das resistências e capacitâncias parasitas do layout para posterior simulação pós-layout.
+
+**Próxima atividade:** iniciar a extração parasitária, conforme o cronograma do projeto, e utilizar os resultados para avaliar o comportamento elétrico pós-layout.
+
+> Observação: o LVS não deve ser registrado como PASS formal, pois o último log apresentou falha de correspondência entre topcells e não chegou à comparação completa.
+
