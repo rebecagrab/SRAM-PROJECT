@@ -1,0 +1,72 @@
+
+Magic 8.3 revision 642 - Compiled on Sun Dec  6 22:01:53 -04 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=10240]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology ihp-sg13g2 ...
+2 Magic internal units = 1 Lambda
+Input style sg13g2(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    pblock sealcont difffill nemitter hvnemitter hvisodiffres sealvia1 sealvia2 sealvia3 sealvia4 sealvia5 sealvia6 pillar solder seal glass thruvia inductor 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading ihp-sg13g2 Device Generator Menu ...
+Using technology "ihp-sg13g2", version 1.0.1
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 6.0
+Library name: LIB
+Reading "$$$CONTEXT_INFO$$$".
+Reading "M8_NMOS_READ".
+Reading "M4_PMOS_PULLUP".
+Reading "M8_DEVICE".
+Reading "M7_DEVICE".
+Reading "M6_DEVICE".
+Reading "M5_DEVICE".
+Reading "M2_DEVICE".
+Reading "M1_DEVICE".
+Reading "M4_DEVICE".
+Reading "M3_DEVICE".
+Reading "SRAM8T_FINAL".
+Reading "SRAM8T_TOPOLOGICAL_PLACEMENT".
+The following types are not handled by extraction and will be treated as non-electrical types:
+    pblock sealcont difffill nemitter hvnemitter hvisodiffres sealvia1 sealvia2 sealvia3 sealvia4 sealvia5 sealvia6 pillar solder seal glass thruvia inductor 
+Extraction style is now "ngspice()"
+Extracting M8_NMOS_READ into M8_NMOS_READ.ext:
+Processing M8_NMOS_READ
+Extracting M8_DEVICE into M8_DEVICE.ext:
+Processing M8_DEVICE
+Extracting M7_DEVICE into M7_DEVICE.ext:
+Processing M7_DEVICE
+Extracting M6_DEVICE into M6_DEVICE.ext:
+Processing M6_DEVICE
+Extracting M5_DEVICE into M5_DEVICE.ext:
+Processing M5_DEVICE
+Extracting M2_DEVICE into M2_DEVICE.ext:
+Processing M2_DEVICE
+Extracting M1_DEVICE into M1_DEVICE.ext:
+Processing M1_DEVICE
+Extracting M4_PMOS_PULLUP into M4_PMOS_PULLUP.ext:
+Processing M4_PMOS_PULLUP
+Extracting M4_DEVICE into M4_DEVICE.ext:
+Processing M4_DEVICE
+Extracting M3_DEVICE into M3_DEVICE.ext:
+Processing M3_DEVICE
+Extracting SRAM8T_FINAL into SRAM8T_FINAL.ext:
+Processing SRAM8T_FINAL
+
+=== EXTRAINDO RESISTENCIAS ===
+Total Nets: 26
+Nets extracted: 0 (0.000000)
+Nets output: 0 (0.000000)
+
+=== CONFIGURANDO SPICE ===
+
+=== GERANDO NETLIST ===
+exttospice finished.
+
+=== PROCESSO CONCLUIDO ===

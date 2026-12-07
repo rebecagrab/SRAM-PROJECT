@@ -1,0 +1,9 @@
+timestamp 1624132479
+version 8.3
+tech ihp-sg13g2
+style ngspice()
+scale 1000 1 0.5
+resistclasses 3000000 67000 110 88 88 88 88 18 11 7000 260000 1360000
+use M8_NMOS_READ M8_NMOS_READ_0 1 0 0 0 1 0
+substrate "w_n26_n26#" 0 0 -26 -26 pw 25312 676 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "M8_NMOS_READ_0/w_n26_n26#" "w_n26_n26#" 0 -25312 -676 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

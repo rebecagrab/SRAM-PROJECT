@@ -115,3 +115,44 @@ Os arquivos atuais não devem ser considerados layout final, DRC-clean ou LVS-cl
 A próxima atividade será a construção do placement topológico da SRAM8T, utilizando os oito dispositivos da netlist como referência, seguida pelo planejamento e execução das interconexões.
 
 **Última atualização:** 23/11/2026.
+
+## 9. Atualização — Extração de parasitários (PEX)
+
+**Data:** 06/12/2026
+
+### 9.1 Ambiente utilizado
+
+- **Ferramenta:** Magic VLSI 8.3.642
+- **PDK:** IHP Open PDK — SG13G2
+- **Layout de referência:** `SRAM8T_FINAL.gds`
+- **Etapa:** extração de parasitários para preparação da simulação pós-layout
+
+### 9.2 Resultados obtidos
+
+Foi executada a extração hierárquica do layout, com geração de arquivos `.ext` e netlists SPICE.
+
+Na netlist gerada foram identificados:
+
+- 55 elementos capacitivos (`C`);
+- nenhum elemento resistivo (`R`) na saída analisada.
+
+Também foram realizadas tentativas de extração resistiva, incluindo uma execução com achatamento da hierarquia (*flatten*). Essas tentativas não produziram resistores parasitas na netlist.
+
+### 9.3 Limitação identificada
+
+A extração atual permite trabalhar com os resultados capacitivos, mas não representa uma extração RC completa. A etapa de extração de resistências permanece pendente de investigação.
+
+### 9.4 Estado da etapa
+
+**PEX parcial:** extração capacitiva obtida; extração resistiva não concluída.
+
+Os arquivos gerados foram preservados para análise e continuidade do fluxo de simulação SPICE.
+
+### 9.5 Próximas atividades
+
+1. Organizar a netlist SPICE extraída.
+2. Preparar ou adaptar o testbench para simulação com os parasitários capacitivos disponíveis.
+3. Executar as simulações pós-layout possíveis com os resultados atuais.
+4. Manter a extração resistiva como pendência técnica, sem classificar o resultado como RC completo.
+
+**Última atualização:** 06/12/2026.

@@ -328,3 +328,75 @@ Durante esta etapa, foram estabelecidas as seguintes práticas para o desenvolvi
 
 > Observação: o LVS não deve ser registrado como PASS formal, pois o último log apresentou falha de correspondência entre topcells e não chegou à comparação completa.
 
+
+---
+
+# Etapa 5 — Extração de parasitários (PEX)
+
+**Data: 06/12/2026**
+
+Nesta etapa foi iniciado o fluxo de extração de capacitâncias e resistências parasitas do layout da SRAM8T, utilizando a ferramenta Magic e o PDK IHP SG13G2.
+
+### 5.1 — Ambiente de extração
+
+- **Ferramenta:** Magic VLSI 8.3.642
+- **PDK:** IHP Open PDK — SG13G2
+- **Layout de referência:** `SRAM8T_FINAL.gds`
+- **Estilo de extração:** `ngspice()`
+
+Foi utilizada a configuração de tecnologia do PDK para realizar a extração.
+
+### 5.2 — Extração hierárquica
+
+Foi executada a extração hierárquica do layout, com geração dos arquivos `.ext` e da netlist SPICE.
+
+A netlist gerada apresentou 55 elementos capacitivos.
+
+### 5.3 — Tentativas de extração resistiva
+
+Foram realizadas tentativas de extração de resistências parasitas utilizando os comandos de extração de resistência do Magic.
+
+Também foi testada uma execução com achatamento da hierarquia (*flatten*).
+
+Nas netlists analisadas, não foram identificados elementos resistivos. Os arquivos `.res.ext` gerados não apresentaram dados de resistência extraída além da linha de escala.
+
+### 5.4 — Resultado da PEX
+
+| Parâmetro | Resultado |
+|---|---|
+| Capacitâncias parasitas | 55 elementos identificados |
+| Resistências parasitas | Nenhum elemento identificado |
+| Extração capacitiva | Obtida |
+| Extração resistiva | Não concluída |
+| Extração RC completa | Pendente |
+
+**Status PEX:** parcial. Os resultados capacitivos foram obtidos, mas a extração resistiva ainda precisa ser resolvida. Portanto, a netlist atual não deve ser considerada uma extração RC completa.
+
+### 5.5 — Arquivos e scripts relacionados
+
+Foram gerados e preservados arquivos de extração, netlists SPICE, scripts TCL e resultados intermediários no diretório:
+
+`sram8t/pex/`
+
+Entre os arquivos relevantes estão:
+
+- `SRAM8T_PEX.gds`
+- `M8_NMOS_READ.ext`
+- `M8_NMOS_READ.mag`
+- `M8_NMOS_READ.spice`
+- `gerar_spice.tcl`
+- `run_pex.tcl`
+- `run_pex_mag.tcl`
+- `resultado_final/`
+- `resultado_final/netlist/`
+- `resultado_final/netlist/rc_completo/`
+
+### 5.6 — Próximas atividades
+
+1. Preparar o testbench SPICE para utilizar a netlist extraída.
+2. Executar as simulações pós-layout com as capacitâncias disponíveis.
+3. Comparar os resultados com as simulações anteriores.
+4. Investigar posteriormente por que a extração resistiva não identificou resistores.
+5. Atualizar este documento quando houver uma extração RC completa.
+
+**Observação:** a conclusão desta etapa não altera os estados anteriores de DRC e LVS. As pendências de validação física permanecem registradas nas seções anteriores.
