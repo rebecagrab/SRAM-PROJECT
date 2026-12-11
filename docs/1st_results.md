@@ -415,3 +415,76 @@ Os principais resultados obtidos foram:
 - **Potência durante a leitura:** 49,32 µW
 
 Esses resultados serão utilizados como **linha de base** para as próximas etapas do projeto, incluindo o desenvolvimento do layout físico da SRAM 8T, as simulações pós-layout e a futura comparação com uma arquitetura SRAM 10T.
+
+---
+
+# 9. Teste de Leitura, Escrita e Nova Leitura — 40 ns
+
+Foi realizada uma segunda simulação transiente da SRAM 8T para verificar a sequência completa de leitura do estado inicial, escrita do estado inverso e leitura do novo estado armazenado.
+
+## 9.1 Configuração
+
+| Parâmetro | Valor |
+|---|---|
+| Tecnologia | IHP SG13G2 |
+| Modelo MOS | PSP 103.6 |
+| Corner | `mos_tt` |
+| Alimentação | 1,2 V |
+| Temperatura | 27 °C |
+| Duração | 40 ns |
+| Passo de simulação | 10 ps |
+| Pontos calculados | 4.065 |
+| Análise | Transiente |
+
+## 9.2 Sequência de operação
+
+1. Inicialização: Q = 1,2 V e QB = 0 V.
+2. Primeira leitura: ativação de RWL e observação da RBL.
+3. Escrita: ativação de WWL e inversão do estado armazenado.
+4. Segunda leitura: nova ativação de RWL para verificar a resposta ao estado inverso.
+5. Retenção: observação dos nós internos após a escrita.
+
+## 9.3 Resultados dos nós de armazenamento
+
+| Medição | Resultado |
+|---|---:|
+| Q antes da escrita | 1,200 V |
+| QB antes da escrita | Aproximadamente 0 V |
+| Q após a escrita | Aproximadamente 0 V |
+| QB após a escrita | 1,200 V |
+| Q no estado final | Aproximadamente 0 V |
+| QB no estado final | 1,200 V |
+
+Os resultados indicam a inversão do estado lógico durante a escrita e a retenção do novo estado até o final da simulação.
+
+## 9.4 Resposta da bitline de leitura
+
+| Medição | Resultado |
+|---|---:|
+| RBL na primeira leitura | 0,524394 V |
+| RBL na segunda leitura | 1,20149 V |
+| Diferença entre as leituras | 0,677096 V |
+
+A primeira leitura apresentou descarga da RBL, enquanto a segunda apresentou tensão próxima à condição de pré-carga. As respostas distintas indicam diferenciação dos estados armazenados pela porta de leitura.
+
+## 9.5 Potência média
+
+A potência média indicada pelo testbench durante o intervalo de 0 ns a 40 ns foi:
+
+**P_avg = 6,8098 µW**
+
+Esse resultado corresponde à janela específica desta simulação e não deve ser confundido com a potência média de 13,64 µW obtida no testbench anterior de 20 ns.
+
+## 9.6 Conclusão
+
+A simulação demonstrou a sequência de leitura, escrita e nova leitura da célula SRAM 8T em nível esquemático. Os nós Q e QB inverteram seus estados durante a escrita e mantiveram o novo estado até o final da análise. A bitline RBL apresentou respostas distintas nas duas operações de leitura.
+
+Os resultados representam validação funcional em nível esquemático com modelos do PDK IHP SG13G2. Não representam ainda uma simulação pós-layout com parasitas.
+
+## 9.7 Arquivos de evidência
+
+- `sram8t_read_write_read.spice` — testbench da sequência de leitura, escrita e leitura.
+- `sram8t_read_write_read.raw` — dados da simulação transiente.
+- `sram8t_tb_local.spice` — testbench funcional anterior.
+- `model_test/test_mosfet.spice` — validação individual dos modelos NMOS e PMOS.
+

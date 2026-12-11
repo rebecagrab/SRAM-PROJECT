@@ -1,0 +1,61 @@
+* SRAM 8T - Testbench com modelos IHP SG13G2
+.title Simulacao SRAM8T
+
+* Alimentacao e referencia
+V1 VDD GND 1.2
+
+* Estimulos de escrita
+V3 net1 GND 1.2
+V2 net2 GND 0
+V4 net3 GND PULSE(0 1.2 12n 10p 10p 5n 50n)
+
+* Estimulo de leitura
+V5 net4 GND PULSE(0 1.2 5n 10p 10p 5n 50n)
+
+* Celula SRAM 8T
+X1 net1 net2 net3 net6 net4 sram8t
+
+* Pre-carga da bitline de leitura
+XPRE net6 net5 VDD VDD sg13_lv_pmos w=0.15u l=0.13u ng=1 m=1
+V_PRE net5 GND PULSE(0 1.2 11n 10p 10p 20n 50n)
+C1 net6 GND 10f
+
+* Modelos IHP SG13G2 - corner TT
+.lib "/home/rebeca/projetos/PDK/IHP-Open-PDK/ihp-sg13g2/libs.tech/ngspice/models/cornerMOSlv.lib" mos_tt
+
+* Transiente
+.tran 10p 20n uic
+
+* Medicoes
+.measure tran t_write TRIG v(net3) VAL=0.6 RISE=1 TARG v(x1.q) VAL=0.6 FALL=1
+.measure tran t_read TRIG v(net4) VAL=0.6 RISE=1 TARG v(net6) VAL=0.6 FALL=1
+
+.measure tran p_avg AVG par('-v(VDD)*i(V1)') FROM=0n TO=20n
+.measure tran p_write AVG par('-v(VDD)*i(V1)') FROM=12n TO=17n
+.measure tran p_read AVG par('-v(VDD)*i(V1)') FROM=5n TO=10n
+
+* Condicoes iniciais
+.ic v(x1.q)=1.2
+.ic v(x1.qb)=0
+
+* Celula SRAM 8T
+.subckt sram8t BLB BL WWL RBL RWL
+
+XM1 Q QB GND GND sg13_lv_nmos w=0.15u l=0.13u ng=1 m=1
+XM2 QB Q GND GND sg13_lv_nmos w=0.15u l=0.13u ng=1 m=1
+
+XM3 Q QB VDD VDD sg13_lv_pmos w=0.15u l=0.13u ng=1 m=1
+XM4 QB Q VDD VDD sg13_lv_pmos w=0.15u l=0.13u ng=1 m=1
+
+XM5 Q WWL BL GND sg13_lv_nmos w=0.15u l=0.13u ng=1 m=1
+XM6 QB WWL BLB GND sg13_lv_nmos w=0.15u l=0.13u ng=1 m=1
+
+XM7 RBL RWL net1 GND sg13_lv_nmos w=0.15u l=0.13u ng=1 m=1
+XM8 net1 Q GND GND sg13_lv_nmos w=0.15u l=0.13u ng=1 m=1
+
+.ends sram8t
+
+.global VDD
+.global GND
+
+.end

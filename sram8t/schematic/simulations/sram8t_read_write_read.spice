@@ -1,0 +1,98 @@
+* SRAM 8T - Teste de leitura, escrita e leitura
+.title SRAM8T - Read Write Read
+
+* Alimentacao
+V1 VDD GND 1.2
+
+* Bitlines de escrita
+V3 net1 GND 1.2
+V2 net2 GND 0
+
+* Wordline de escrita: 12ns ate 17ns
+V4 net3 GND PULSE(0 1.2 12n 10p 10p 5n 100n)
+
+* Wordline de leitura: primeira leitura em 5ns
+* Segunda leitura em 25ns
+V5 net4 GND PWL(
++ 0n 0
++ 5n 0
++ 5.01n 1.2
++ 10n 1.2
++ 10.01n 0
++ 25n 0
++ 25.01n 1.2
++ 30n 1.2
++ 30.01n 0
++ 40n 0
+)
+
+* Celula SRAM 8T
+X1 net1 net2 net3 net6 net4 sram8t
+
+* Pre-carga da bitline de leitura
+XPRE net6 net5 VDD VDD sg13_lv_pmos w=0.15u l=0.13u ng=1 m=1
+
+* Pre-carga antes da primeira e da segunda leitura
+V_PRE net5 GND PWL(
++ 0n 0
++ 11n 0
++ 11.01n 1.2
++ 18n 1.2
++ 18.01n 0
++ 24n 0
++ 24.01n 1.2
++ 40n 1.2
+)
+
+C1 net6 GND 10f
+
+* Modelos IHP SG13G2 - TT
+.lib "/home/rebeca/projetos/PDK/IHP-Open-PDK/ihp-sg13g2/libs.tech/ngspice/models/cornerMOSlv.lib" mos_tt
+
+* Simulacao transiente
+.tran 10p 40n uic
+
+* Condicoes iniciais
+.ic v(x1.q)=1.2
+.ic v(x1.qb)=0
+
+* Estado antes da escrita
+.measure tran q_before_write FIND v(x1.q) AT=10n
+.measure tran qb_before_write FIND v(x1.qb) AT=10n
+
+* Estado depois da escrita
+.measure tran q_after_write FIND v(x1.q) AT=20n
+.measure tran qb_after_write FIND v(x1.qb) AT=20n
+
+* Resposta da bitline nas duas leituras
+.measure tran rbl_read1 FIND v(net6) AT=8n
+.measure tran rbl_read2 FIND v(net6) AT=28n
+
+* Estado final
+.measure tran q_final FIND v(x1.q) AT=35n
+.measure tran qb_final FIND v(x1.qb) AT=35n
+
+* Potencia media
+.measure tran p_avg AVG par('-v(VDD)*i(V1)') FROM=0n TO=40n
+
+* Subcircuito SRAM 8T
+.subckt sram8t BLB BL WWL RBL RWL
+
+XM1 Q QB GND GND sg13_lv_nmos w=0.15u l=0.13u ng=1 m=1
+XM2 QB Q GND GND sg13_lv_nmos w=0.15u l=0.13u ng=1 m=1
+
+XM3 Q QB VDD VDD sg13_lv_pmos w=0.15u l=0.13u ng=1 m=1
+XM4 QB Q VDD VDD sg13_lv_pmos w=0.15u l=0.13u ng=1 m=1
+
+XM5 Q WWL BL GND sg13_lv_nmos w=0.15u l=0.13u ng=1 m=1
+XM6 QB WWL BLB GND sg13_lv_nmos w=0.15u l=0.13u ng=1 m=1
+
+XM7 RBL RWL net1 GND sg13_lv_nmos w=0.15u l=0.13u ng=1 m=1
+XM8 net1 Q GND GND sg13_lv_nmos w=0.15u l=0.13u ng=1 m=1
+
+.ends sram8t
+
+.global VDD
+.global GND
+
+.end
