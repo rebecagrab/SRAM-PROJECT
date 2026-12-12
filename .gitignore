@@ -1,0 +1,24 @@
+# Ambientes Python
+.venv/
+.venv-*/
+venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Logs temporários
+*.log
+
+# Resultados temporários de execução LVS
+sram8t/layout/physical/LVS_SRAM8T_REAL_COMPARISON/
+
+# Resultados temporários de extração e testes PEX
+sram8t/pex/extfiles/
+sram8t/pex/teste_*.log
+sram8t/pex/resultado_final/netlist/rc_teste_flatten/
+
+# Arquivos temporários de editor e sistema
+*.swp
+*~
+.DS_Store

@@ -156,3 +156,69 @@ Os arquivos gerados foram preservados para análise e continuidade do fluxo de s
 4. Manter a extração resistiva como pendência técnica, sem classificar o resultado como RC completo.
 
 **Última atualização:** 06/12/2026.
+
+---
+
+## 10. Atualização — Diagnóstico de conectividade e LVS
+
+**Data:** 12/12/2026
+
+### 10.1. Ambiente de verificação
+
+- Ferramenta: KLayout 0.30.13
+- PDK: IHP Open PDK — SG13G2
+- Fluxo: script de comparação LVS desenvolvido para o projeto
+- Layout analisado: `SRAM8T_TOPOLOGICAL_PLACEMENT.gds`
+- Netlist de referência: `sram8t/schematic/simulations/sram8t_lvs.spice`
+- Modo de execução: flat
+
+### 10.2. Resultado da extração
+
+A extração física identificou oito dispositivos MOS:
+
+- 6 NMOS;
+- 2 PMOS.
+
+As dimensões extraídas correspondem aos dispositivos previstos na arquitetura da célula.
+
+Entretanto, a extração apresentou redes elétricas independentes para os terminais dos dispositivos, sem reproduzir as conexões necessárias entre os transistores e os sinais externos da SRAM8T.
+
+Também foram identificadas limitações na conectividade dos terminais de bulk, especialmente na associação dos dispositivos PMOS à alimentação.
+
+### 10.3. Resultado da comparação LVS
+
+A comparação entre o layout e a netlist esquemática foi executada, apresentando:
+
+`FAIL — Netlists don't match`
+
+O resultado é compatível com o estado atual do arquivo analisado, que representa o posicionamento dos dispositivos, sem a implementação completa das interconexões elétricas.
+
+Portanto, o reconhecimento dos oito dispositivos não representa aprovação LVS.
+
+### 10.4. Inspeção geométrica dos dispositivos
+
+Foi realizada inspeção das geometrias físicas nas camadas:
+
+- Activ (1/0);
+- GatPoly (5/0);
+- Cont (6/0);
+- Metal1 (8/0);
+- Via1 (19/0);
+- Metal2 (10/0).
+
+A inspeção do dispositivo M8 confirmou a presença da região ativa, do Gate em Poly e dos contatos de difusão com Metal1. As camadas Via1 e Metal2 não estavam presentes na estrutura analisada.
+
+### 10.5. Estado atualizado
+
+- Oito dispositivos MOS reconhecidos pela extração.
+- Posicionamento físico preliminar preservado.
+- Conectividade elétrica completa ainda não implementada.
+- Comparação LVS executada, com resultado FAIL.
+- DRC do arquivo analisado nesta etapa ainda não comprovado.
+- PEX RC completo permanece pendente.
+
+**Status geral:** desenvolvimento físico em andamento. O arquivo `SRAM8T_TOPOLOGICAL_PLACEMENT.gds` não deve ser considerado layout roteado ou validado por LVS.
+
+### 10.6. Próximo direcionamento
+
+O desenvolvimento será concentrado no encerramento tecnicamente documentado da implementação física e na organização dos resultados de simulação para elaboração do artigo científico.

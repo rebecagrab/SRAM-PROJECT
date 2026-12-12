@@ -400,3 +400,45 @@ Entre os arquivos relevantes estão:
 5. Atualizar este documento quando houver uma extração RC completa.
 
 **Observação:** a conclusão desta etapa não altera os estados anteriores de DRC e LVS. As pendências de validação física permanecem registradas nas seções anteriores.
+
+---
+
+# Etapa 6 — Nova comparação LVS e inspeção geométrica
+
+**Data: 12/12/2026**
+
+### 6.1. Layout e netlist utilizados
+
+Foi realizada uma nova tentativa de comparação entre o layout físico e a netlist de referência.
+
+- Layout: `SRAM8T_TOPOLOGICAL_PLACEMENT.gds`
+- Top cell: `SRAM8T_TOPOLOGICAL_PLACEMENT`
+- Netlist: `sram8t_lvs.spice`
+- Ferramenta: KLayout 0.30.13
+- Modo: flat
+
+### 6.2. Resultado
+
+A extração identificou oito dispositivos MOS, sendo seis NMOS e dois PMOS.
+
+A comparação apresentou:
+
+`FAIL — Netlists don't match`
+
+A análise da netlist extraída mostrou que os dispositivos foram reconhecidos, mas suas conexões elétricas não correspondem à topologia do esquemático.
+
+O layout utilizado nessa execução é um posicionamento de dispositivos sem roteamento elétrico completo.
+
+### 6.3. Inspeção das camadas
+
+Foi inspecionada a geometria do transistor M8, incluindo Active, Gate Poly, Contact e Metal1.
+
+Foram identificados dois contatos de difusão e a região de Gate em Poly. Não foram encontradas as camadas Via1 e Metal2 no dispositivo inspecionado.
+
+A inspeção confirma a geometria local do transistor, mas não comprova a conectividade completa da célula.
+
+### 6.4. Conclusão da etapa
+
+A comparação LVS permanece reprovada. A extração dos oito dispositivos é um resultado intermediário e não representa validação elétrica da SRAM8T.
+
+A próxima etapa do projeto será definida com foco na documentação dos resultados e no encerramento organizado da implementação física.
