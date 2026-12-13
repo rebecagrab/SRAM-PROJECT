@@ -1,0 +1,20 @@
+* Extracted by KLayout with SG13G2 LVS runset on : 12/12/2026 19:55
+
+.SUBCKT SRAM8T_TOPOLOGICAL_PLACEMENT
+M$1 \$2 \$10 \$2 \$1 sg13_lv_nmos L=0.13u W=0.15u AS=0.1005p AD=0.09375p
++ PS=1.34u PD=0.995u rfmode=0
+M$2 \$2 \$6 \$2 \$1 sg13_lv_nmos L=0.13u W=0.15u AS=0.09375p AD=0.1005p
++ PS=0.995u PD=1.34u rfmode=0
+M$3 \$2 \$7 \$2 \$1 sg13_lv_nmos L=0.13u W=0.15u AS=0.1005p AD=0.1005p PS=1.34u
++ PD=1.34u rfmode=0
+M$4 \$2 \$3 \$2 \$1 sg13_lv_nmos L=0.13u W=0.15u AS=0.1005p AD=0.1005p PS=1.34u
++ PD=1.34u rfmode=0
+M$5 \$2 \$13 \$2 \$1 sg13_lv_nmos L=0.13u W=0.15u AS=0.1005p AD=0.1005p
++ PS=1.34u PD=1.34u rfmode=0
+M$6 \$2 \$12 \$2 \$1 sg13_lv_nmos L=0.13u W=0.15u AS=0.1005p AD=0.1005p
++ PS=1.34u PD=1.34u rfmode=0
+M$7 \$15 \$20 \$16 \$21 sg13_lv_pmos L=0.13u W=0.15u AS=0.1005p AD=0.1005p
++ PS=1.34u PD=1.34u rfmode=0
+M$8 \$17 \$23 \$18 \$24 sg13_lv_pmos L=0.13u W=0.15u AS=0.1005p AD=0.1005p
++ PS=1.34u PD=1.34u rfmode=0
+.ENDS SRAM8T_TOPOLOGICAL_PLACEMENT

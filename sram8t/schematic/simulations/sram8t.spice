@@ -1,5 +1,5 @@
 ** sch_path: /home/designer/shared/SRAM-PROJECT/sram8t/schematic/sram8t.sch
-**.subckt sram8t BLB BL WWL RBL RWL
+.subckt sram8t BLB BL WWL RBL RWL
 *.iopin BL
 *.iopin BLB
 *.ipin WWL
@@ -13,7 +13,7 @@ XM5 Q WWL BL GND sg13_lv_nmos w=0.15u l=0.13u ng=1 m=1
 XM6 QB WWL BLB GND sg13_lv_nmos w=0.15u l=0.13u ng=1 m=1
 XM7 RBL RWL net1 GND sg13_lv_nmos w=0.15u l=0.13u ng=1 m=1
 XM8 net1 Q GND GND sg13_lv_nmos w=0.15u l=0.13u ng=1 m=1
-**.ends
+.ends
 .GLOBAL GND
 .GLOBAL VDD
 .end
